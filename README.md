@@ -1,0 +1,1 @@
+# Atividade-com-o-comando-while-em-python
